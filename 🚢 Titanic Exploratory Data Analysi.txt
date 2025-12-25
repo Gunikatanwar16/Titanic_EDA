@@ -1,0 +1,109 @@
+🚢 Titanic Exploratory Data Analysis (EDA)
+
+📄 Project Overview
+This project performs Exploratory Data Analysis (EDA) on the Titanic dataset to understand passenger demographics, data distribution, and patterns using Python. The main objective is to explore the dataset, identify missing values, and visualize important features before any predictive modeling.
+
+The dataset used is the Kaggle Titanic Test Dataset, which does not contain the target variable Survived. The scope is limited to data exploration and visualization.
+
+📊 Dataset Information
+
+Source: Kaggle Titanic Dataset
+
+Dataset Type: Test dataset
+
+File Format: Excel (.xlsx)
+
+Columns Description:
+
+🆔 PassengerId: Unique ID of each passenger
+
+🎟️ Pclass: Passenger class (1st, 2nd, 3rd)
+
+🧑 Name: Passenger name
+
+👤 Sex: Gender of the passenger
+
+🎂 Age: Age of the passenger
+
+👨‍👩‍👧‍👦 SibSp: Number of siblings/spouses aboard
+
+👪 Parch: Number of parents/children aboard
+
+🎫 Ticket: Ticket number
+
+💰 Fare: Passenger fare
+
+🛏️ Cabin: Cabin number
+
+⚓ Embarked: Port of embarkation
+
+🛠️ Tools and Libraries Used
+Python, Pandas, Matplotlib, Seaborn, Jupyter Notebook
+
+📁 Project Structure
+
+Titanic_EDA/
+│
+├── data/
+│   └── test_dataset.xlsx       # Titanic test dataset file
+│
+├── notebooks/
+│   └── Titanic_EDA.ipynb       # Jupyter Notebook with EDA
+│
+├── visuals/
+│   └── *.png                   # Generated plots and visualizations
+│
+├── README.md                   # Project overview and instructions
+│
+└── requirements.txt            # Required Python libraries
+
+
+🔍 Exploratory Data Analysis Performed
+
+🏷️ Passenger Class Distribution
+
+👥 Gender Distribution
+
+🎂 Age Analysis (Distribution, Skewness, Outliers)
+
+💰 Fare Analysis (Distribution & Outliers)
+
+⚓ Embarked Port Analysis
+
+❗ Missing Values Identification
+
+💡 Key Insights
+
+Most passengers are in 3rd class.
+
+Male passengers outnumber female passengers.
+
+Age distribution is right-skewed, showing more young passengers.
+
+Few passengers paid very high fares (outliers).
+
+Most passengers embarked from port S, followed by C and Q.
+
+Features like Cabin and Age have missing values that need careful handling.
+
+🚀 How to Run the Project
+
+Clone the repository:
+git clone <repository_url>
+
+Go to project folder:
+cd Titanic_EDA
+
+Install dependencies:
+pip install -r requirements.txt
+
+Open the notebook:
+jupyter notebook notebooks/Titanic_EDA.ipynb
+
+Explore the visualizations and analysis
+
+✅ Conclusion
+This EDA provides a clear understanding of the Titanic test dataset’s structure and patterns. Key insights include passenger demographics, fare distribution, and embarkation trends, which are useful for future predictive modeling.
+
+👩‍💻 Author
+Gunika Tanwar
